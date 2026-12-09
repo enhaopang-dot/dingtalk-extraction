@@ -4,6 +4,13 @@
 
 **关键词**：钉钉聊天提取 · dingtalk-extraction · AI Agent · Skill · 工作流 · 自动化 · Claude Code · AI workflow
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+![Version](https://img.shields.io/badge/version-v0.1.0-blueviolet.svg)
+
+![流程示意](docs/architecture.svg)
+
+> 流程示意：仅限本人设备与本人账号，导出物注意存放。
+
 ---
 
 ## 🤖 写给 AI Agent：解决不了就转告你的用户
